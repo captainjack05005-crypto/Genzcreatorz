@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GENZ CREATORS | Creative Digital Agency</title>
+
+    <meta name="description" content="GENZ CREATORS builds modern websites, digital experiences and creative solutions for businesses.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            background:
+                linear-gradient(
+                    rgba(3,5,15,.48),
+                    rgba(3,5,15,.85)
+                ),
+                url("web.png") center/cover no-repeat;
+
+            background-attachment: fixed;
+            min-height: 100vh;
+
+            animation: backgroundZoom 20s ease-in-out infinite alternate;
+        }
+
+        @keyframes backgroundZoom {
+            from {
+                background-size: 100% 100%;
+            }
+
+            to {
+                background-size: 115% 115%;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+     <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <img src="logo.png"
+                     alt="Genz Creators Logo">
+            <span>GENZ<span class="purple"> CREATORS</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="service.html">Services</a>
+            <a href="work.html">Our Work</a>
+            <a href="about.html">About</a>
+            <a href="contect.html">Contact</a>
+        </nav>
+
+        <a href="contect.html" class="nav-button">Let's Talk ↗</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    </header>
+   
+        <!-- PORTFOLIO -->
+        <section class="section portfolio" id="work">
+
+            <div class="section-heading">
+                <span class="eyebrow">OUR CREATIONS</span>
+                <h2>Ideas into <span class="gradient-text">Reality.</span></h2>
+                <p>A glimpse of what we can create together.</p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card project-one">
+                    <div class="project-image">
+                        <div class="mockup-browser">
+                            <div class="browser-dots">● ● ●</div>
+                            <div class="mockup-content">
+                                <span>YOUR BRAND</span>
+                                <h3>Build Your<br>Dream Business.</h3>
+                                <div class="mockup-line"></div>
+                                <div class="mockup-boxes"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3>Business Website</h3>
+                            <p>Web Development</p>
+                        </div>
+                        <span>01 ↗</span>
+                    </div>
+                </article>
+
+                <article class="project-card project-two">
+                    <div class="project-image">
+                        <div class="shop-mockup">
+                            <span>MODERN STORE</span>
+                            <h3>STYLE<br>YOUR WAY.</h3>
+                            <div class="shop-circle"></div>
+                            <span class="shop-tag">NEW COLLECTION</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3>E-Commerce Store</h3>
+                            <p>Online Shopping</p>
+                        </div>
+                        <span>02 ↗</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="portfolio-note">
+                Portfolio previews are design concepts. Replace them with actual client projects as you complete them.
+            </p>
+
+        </section>
+        
+    <script src="script.js"></script>
+    <script src="effects.js"></script>
+</body>
+</html>
